@@ -1,0 +1,4 @@
+
+> ui@1.0.0 build /workspaces/dharapush/packages/ui
+> tsc -p tsconfig.json
+
