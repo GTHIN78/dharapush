@@ -1,0 +1,1 @@
+Placeholder shared config package.

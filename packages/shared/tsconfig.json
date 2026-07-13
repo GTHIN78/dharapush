@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "../../dist/packages/shared",
+    "composite": true,
+    "tsBuildInfoFile": "../../.tsbuildinfo/shared.tsbuildinfo",
+    "incremental": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["../../dist", "../../node_modules"]
+}

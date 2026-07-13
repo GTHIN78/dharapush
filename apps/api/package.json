@@ -1,19 +1,37 @@
 {
   "name": "api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Dharapush API package",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc -p tsconfig.json",
+    "dev": "ts-node-dev --respawn --transpile-only ../../src/main.ts",
+    "start": "node ../../dist/apps/api/src/main.js",
+    "start:dev": "pnpm exec ts-node-dev --respawn --transpile-only src/main.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.32.1",
   "dependencies": {
-    "@prisma/client": "^7.8.0"
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/config": "^3.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "@nestjs/swagger": "^7.0.0",
+    "@prisma/client": "^7.8.0",
+    "class-transformer": "^0.5.0",
+    "class-validator": "^0.3.0",
+    "compression": "^1.8.1",
+    "helmet": "^8.3.0",
+    "ioredis": "^5.11.1",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.0.0",
+    "swagger-ui-express": "^5.0.1"
   },
   "devDependencies": {
-    "prisma": "^7.8.0"
+    "@types/compression": "^1.8.1",
+    "prisma": "^7.8.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.0"
   }
 }

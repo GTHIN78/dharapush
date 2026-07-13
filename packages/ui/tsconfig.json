@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "../../dist/packages/ui",
+    "composite": true,
+    "tsBuildInfoFile": "../../.tsbuildinfo/ui.tsbuildinfo",
+    "incremental": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["../../dist", "../../node_modules"]
+}
