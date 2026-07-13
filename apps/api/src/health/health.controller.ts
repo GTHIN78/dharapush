@@ -6,10 +6,9 @@ export class HealthController {
   getHealth() {
     return {
       success: true,
-      service: 'dharapush-api',
       status: 'ok',
+      service: 'dharapush-api',
       version: '0.1.0',
-      timestamp: new Date().toISOString(),
     };
   }
 }
